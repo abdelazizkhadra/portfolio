@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { notFound } from 'next/navigation';
 import { IBM_Plex_Sans, JetBrains_Mono, Tajawal } from 'next/font/google';
 import '../globals.css';
+import { Analytics } from '@vercel/analytics/next';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { RevealObserver } from '@/components/RevealObserver';
@@ -61,6 +62,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         <main id="main" className="flex-1">{children}</main>
         <Footer locale={l} />
         <RevealObserver />
+        <Analytics />
       </body>
     </html>
   );

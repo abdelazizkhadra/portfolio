@@ -10,6 +10,7 @@
     "postbuild": "cp public/404.html out/404.html && rm -rf out/404"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "lucide-react": "0.544.0",
     "next": "15.5.29",
     "react": "19.1.10",
