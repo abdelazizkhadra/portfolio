@@ -1,0 +1,44 @@
+/* Generated from the brand system tokens.json (Abdelaziz Khadra). Edit tokens there, then regenerate. */
+:root,
+[data-theme='dark'] {
+  --bg: 11 15 20;
+  --surface: 19 25 34;
+  --surface-2: 26 34 48;
+  --border: 31 41 55;
+  --border-control: 107 114 128;
+  --text: 243 244 246;
+  --text-2: 156 163 175;
+  --accent: 45 212 191;
+  --accent-hover: 94 234 212;
+  --on-accent: 4 32 29;
+  --accent-soft: 15 46 43;
+  --focus-ring: 94 234 212;
+  --status-done: 52 211 153;
+  --status-progress: 251 191 36;
+  --status-prototype: 125 211 252;
+  --danger: 248 113 113;
+  --elev-1: none;
+  --elev-2: 0 8px 24px #00000066;
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  --bg: 250 250 249;
+  --surface: 255 255 255;
+  --surface-2: 245 245 244;
+  --border: 231 229 228;
+  --border-control: 138 133 128;
+  --text: 17 24 39;
+  --text-2: 87 83 78;
+  --accent: 15 118 110;
+  --accent-hover: 17 94 89;
+  --on-accent: 255 255 255;
+  --accent-soft: 204 251 241;
+  --focus-ring: 13 148 136;
+  --status-done: 4 120 87;
+  --status-progress: 180 83 9;
+  --status-prototype: 3 105 161;
+  --danger: 185 28 28;
+  --elev-1: 0 1px 2px #1118270f, 0 1px 3px #1118270a;
+  --elev-2: 0 8px 24px #11182714;
+  color-scheme: light;
+}
