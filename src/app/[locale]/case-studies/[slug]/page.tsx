@@ -79,7 +79,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ loca
                   ))}
                 </ul>
               )}
-              {s.images && <div className="mt-6"><Gallery images={s.images} locale={l} columns={s.images.length > 2 ? 4 : 2} /></div>}
+              {s.images && <div className="mt-6"><Gallery images={s.images} locale={l} columns={s.images.length > 2 ? 4 : 2} wide={s.wide} /></div>}
             </section>
           ))}
           <div className="mt-10 flex flex-wrap gap-3">

@@ -22,6 +22,8 @@ export interface Project {
   challenge?: { problem: L; solution: L };
   shots?: Shot[];
   shotsAreDesign?: boolean;
+  /** Shots are wide case-study slides, not single phone screens. */
+  shotsWide?: boolean;
   cover?: string;
   github?: string;
   demo?: string;
@@ -107,14 +109,60 @@ export const projects: Project[] = [
     year: '2026',
     solo: true,
     summary: {
-      ar: 'تصميم كامل لتطبيق تسوق منتجات صحية يعتمد على الذكاء الاصطناعي، من البحث حتى نموذج تفاعلي عالي الدقة. اختبار المستخدمين هو الخطوة التالية.',
-      en: 'The complete UI/UX of an AI-assisted shopping app for health products, from research to an interactive high-fidelity prototype. User testing is the next step.',
+      ar: 'إعادة تصميم كاملة لتطبيق صيدلية إلكترونية عربي أولاً، مع توصيات ذكية تشرح سبب كل اقتراح. هوية جديدة ونظام تصميم و64 شاشة (34 عربية و30 إنجليزية) ونموذج تفاعلي مترابط في Figma.',
+      en: 'A full redesign of an Arabic-first pharmacy shopping app, with recommendations that explain themselves. New identity, a token-based design system, 64 screens (34 Arabic, 30 English) and a fully linked Figma prototype.',
+    },
+    problem: {
+      ar: 'ملف التصميم الأصلي كان مزدحماً ولا يوحي بالثقة: الذكاء الاصطناعي في كل شاشة، صور وأسعار وعملات غير متطابقة، عناصر متداخلة، ولا يوجد أي نظام ألوان أو خطوط. في تطبيق صحي، هذا يضعف الثقة بالمنتج.',
+      en: 'The original design file was busy and did not feel trustworthy: AI on every screen, mismatched photos, prices and currencies, overlapping elements, and no colour or type system at all. In a health app, that undermines trust.',
+    },
+    solution: {
+      ar: 'راجعت الملف شاشة بشاشة، ثم بنيت هوية هادئة ونظام تصميم من 73 متغيراً و41 مكوّناً، وأعدت تصميم الرحلة من أول تشغيل حتى استلام الطلب: رفع الوصفة الطبية، محادثة الصيدلي، معلوماتي الصحية، وإعادة الطلب. التوصيات أصبحت ميزة هادئة واحدة تقول دائماً لماذا ظهرت.',
+      en: 'I audited the file screen by screen, then built a calm identity and a design system of 73 variables and 41 components, and redesigned the journey from first launch to delivered order: prescription upload, pharmacist chat, my health info and reorder. Recommendations became one quiet feature that always says why it appears.',
     },
     role: {
-      ar: 'تصميم تجربة المستخدم والواجهات بالكامل في Figma.',
-      en: 'All of the UX and UI design, in Figma.',
+      ar: 'تصميم المنتج كاملاً بشكل فردي: المراجعة، تجربة المستخدم، الواجهات، نظام التصميم، والنموذج التفاعلي في Figma.',
+      en: 'All of the product design, solo: audit, UX, UI, design system and prototype, in Figma.',
     },
-    stack: ['Figma', 'UX Research', 'Wireframing', 'Prototyping'],
+    stack: ['Figma', 'Design System', 'UX Audit', 'RTL / LTR', 'Prototyping'],
+    features: {
+      ar: [
+        'الوصول إلى الدفع في 4 نقرات من الرئيسية داخل النموذج التفاعلي.',
+        'رفع الوصفة الطبية من الرئيسية، مع مراجعة الصيدلي قبل الطلب.',
+        'توصيات بمطابقة اختيارية وسبب مكتوب بلغة بسيطة، وتذكير بإعادة الطلب.',
+        'تصميم عربي أولاً بالكامل، وكل شاشة أساسية لها نسخة إنجليزية معكوسة.',
+        '524 تفاعلاً في النموذج، وحركة تتبع اتجاه القراءة في كل لغة.',
+        'تباين ألوان مقاس حسب WCAG، ومساحات لمس لا تقل عن 44 × 44.',
+      ],
+      en: [
+        'Checkout in 4 taps from Home in the prototype.',
+        'Prescription upload from Home, with a pharmacist review before ordering.',
+        'Recommendations with an optional match badge, a plain-language reason, and refill reminders.',
+        'Arabic-first throughout, with every core screen mirrored for English.',
+        '524 prototype interactions, with motion that follows the reading direction.',
+        'Measured WCAG colour contrast and 44 × 44 minimum touch targets.',
+      ],
+    },
+    challenge: {
+      problem: {
+        ar: 'المطلوب كان نظام توصيات بالذكاء الاصطناعي، لكن دون أن يطغى الذكاء الاصطناعي على تجربة الشراء أو يبدو كإعلان.',
+        en: 'The brief asked for AI recommendations, without letting AI take over the shopping experience or feel like advertising.',
+      },
+      solution: {
+        ar: 'أخرجت الذكاء الاصطناعي من التنقل تماماً، وحصرته في صف «مقترح لك» وصفحة واحدة. كل اقتراح يعرض منتجاً حقيقياً بسعره، وسبباً واضحاً، وزر إضافة واحداً، مع تنبيه أنه ليس بديلاً عن استشارة الصيدلي.',
+        en: 'I took AI out of the navigation entirely and kept it to one "Recommended for you" row and one screen. Each suggestion shows a real product and price, a clear reason and one add button, with a note that it is not a substitute for pharmacist advice.',
+      },
+    },
+    cover: '/images/healthmart-ai/cover.webp',
+    shots: [
+      { src: '/images/healthmart-ai/hero.webp', alt: { ar: 'واجهة المشروع: الرئيسية وصفحة المنتج بالعربية والإنجليزية', en: 'Project hero: Home and product page in Arabic and English' } },
+      { src: '/images/healthmart-ai/final-design.webp', alt: { ar: 'التصميم النهائي: السلة والوصفة الطبية والرئيسية والمنتج والحساب', en: 'Final design: cart, prescription, home, product and account' } },
+      { src: '/images/healthmart-ai/ai-recommendations.webp', alt: { ar: 'تجربة التوصيات قبل وبعد إعادة التصميم', en: 'The recommendation experience, before and after' } },
+      { src: '/images/healthmart-ai/all-screens.webp', alt: { ar: 'كل الشاشات: 34 عربية و30 إنجليزية', en: 'Every screen: 34 Arabic and 30 English' } },
+    ],
+    shotsAreDesign: true,
+    shotsWide: true,
+    caseStudy: 'healthmart-ai',
     featured: true,
   },
   {

@@ -75,7 +75,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ locale
           <section className="border-t border-line py-10">
             <h2 className="text-xl font-semibold md:text-2xl">{u.gallery[l]}</h2>
             {p.shotsAreDesign && <p className="mt-2 text-sm text-muted">{u.imageNote[l]}</p>}
-            <div className="mt-6"><Gallery images={p.shots} locale={l} /></div>
+            <div className="mt-6"><Gallery images={p.shots} locale={l} wide={p.shotsWide} /></div>
           </section>
         ) : (
           <Block title={u.gallery[l]}><p>{u.pending[l]}</p></Block>
