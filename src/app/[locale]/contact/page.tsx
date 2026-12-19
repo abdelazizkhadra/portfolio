@@ -1,6 +1,6 @@
 import { Mail, MapPin, Phone } from 'lucide-react';
 import { ContactForm } from '@/components/ContactForm';
-import { BehanceIcon, GitHubIcon, LinkedInIcon, WhatsAppIcon, XIcon } from '@/components/Icons';
+import { BehanceIcon, FigmaIcon, GitHubIcon, LinkedInIcon, WhatsAppIcon, XIcon } from '@/components/Icons';
 import { profile } from '@/content/profile';
 import type { Locale } from '@/lib/i18n';
 import { pageMeta } from '@/lib/seo';
@@ -25,6 +25,7 @@ export default async function Contact({ params }: { params: Promise<{ locale: Lo
     { Icon: LinkedInIcon, label: 'LinkedIn', value: 'abdelaziz-khadra', href: profile.links.linkedin },
     { Icon: GitHubIcon, label: 'GitHub', value: 'abdelazizkhadra', href: profile.links.github },
     { Icon: BehanceIcon, label: 'Behance', value: 'abdeleakhadra', href: profile.links.behance },
+    { Icon: FigmaIcon, label: 'Figma', value: '@khadrarami00', href: profile.links.figma },
     { Icon: XIcon, label: 'X', value: '@azzouz_02', href: profile.links.x },
   ];
   return (

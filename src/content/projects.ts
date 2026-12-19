@@ -27,6 +27,8 @@ export interface Project {
   cover?: string;
   github?: string;
   demo?: string;
+  /** Figma file or profile link. */
+  figma?: string;
   caseStudy?: string;
   featured: boolean;
 }
@@ -162,6 +164,7 @@ export const projects: Project[] = [
     ],
     shotsAreDesign: true,
     shotsWide: true,
+    figma: 'https://www.figma.com/@khadrarami00',
     caseStudy: 'healthmart-ai',
     featured: true,
   },

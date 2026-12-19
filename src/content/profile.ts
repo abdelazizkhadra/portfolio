@@ -23,6 +23,7 @@ export const profile = {
     github: 'https://github.com/abdelazizkhadra',
     linkedin: 'https://www.linkedin.com/in/abdelaziz-khadra-701481362',
     behance: 'https://www.behance.net/abdeleakhadra',
+    figma: 'https://www.figma.com/@khadrarami00',
     x: 'https://x.com/azzouz_02',
   },
   /** Formspree form id (formspree.io). Empty = the form opens the visitor's email app instead. */

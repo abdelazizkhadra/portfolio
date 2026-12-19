@@ -1,11 +1,12 @@
 import { profile } from '@/content/profile';
-import { BehanceIcon, GitHubIcon, LinkedInIcon, XIcon } from './Icons';
+import { BehanceIcon, FigmaIcon, GitHubIcon, LinkedInIcon, XIcon } from './Icons';
 
 export function SocialLinks({ className = '' }: { className?: string }) {
   const items = [
     { href: profile.links.github, label: 'GitHub', Icon: GitHubIcon },
     { href: profile.links.linkedin, label: 'LinkedIn', Icon: LinkedInIcon },
     { href: profile.links.behance, label: 'Behance', Icon: BehanceIcon },
+    { href: profile.links.figma, label: 'Figma', Icon: FigmaIcon },
     { href: profile.links.x, label: 'X', Icon: XIcon },
   ];
   return (

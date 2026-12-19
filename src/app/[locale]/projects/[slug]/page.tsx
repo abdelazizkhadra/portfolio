@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, ArrowRight, ExternalLink } from 'lucide-react';
 import { Gallery } from '@/components/Gallery';
-import { GitHubIcon } from '@/components/Icons';
+import { FigmaIcon, GitHubIcon } from '@/components/Icons';
 import { StatusBadge } from '@/components/StatusBadge';
 import { getProject, projects } from '@/content/projects';
 import { locales, ui, type Locale } from '@/lib/i18n';
@@ -81,9 +81,10 @@ export default async function ProjectPage({ params }: { params: Promise<{ locale
           <Block title={u.gallery[l]}><p>{u.pending[l]}</p></Block>
         )}
         <Block title={u.links[l]}>
-          {p.github || p.demo ? (
+          {p.github || p.demo || p.figma ? (
             <div className="flex flex-wrap gap-3">
               {p.github && <a href={p.github} target="_blank" rel="noopener noreferrer" className="btn-secondary"><GitHubIcon /> {u.github[l]}</a>}
+              {p.figma && <a href={p.figma} target="_blank" rel="noopener noreferrer" className="btn-secondary"><FigmaIcon /> {l === 'ar' ? 'حسابي على Figma' : 'My Figma profile'}</a>}
               {p.demo && <a href={p.demo} target="_blank" rel="noopener noreferrer" className="btn-secondary"><ExternalLink size={18} aria-hidden /> {u.demo[l]}</a>}
             </div>
           ) : (
